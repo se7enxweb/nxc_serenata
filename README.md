@@ -15,3 +15,5 @@ This is a simple tool to send configuration files to this @mail web service.
     nxcSerenata::get()->send( 'user@email.com', $config );
     // or
     $t->send( 'user@mail.com' );
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

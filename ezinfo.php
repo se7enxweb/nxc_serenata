@@ -6,6 +6,7 @@ class nxc_serenataInfo
     {
         return array( 'Name' => 'NXC Serenata',
                       'Version' => '0.1',
+                      'Official status' => 'Community Project',
                       'Copyright' => 'Copyright (C) 2013 NXC AS',
                       'License' => 'GNU General Public License v2.0'
                      );
